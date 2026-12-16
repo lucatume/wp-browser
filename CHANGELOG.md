@@ -4,6 +4,10 @@ This project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [unreleased] Unreleased
 
+### Changed
+
+- Allow `vlucas/phpdotenv` `^5.8.1` in addition to `^4.3`. The 4.x line is end-of-life and is affected by the denial-of-service advisories GHSA-cj75-hrg2-rf88, GHSA-3jfq-76j9-qmgg and GHSA-v37r-475v-c294, which Composer blocks for projects that require stable packages, leaving them with no installable `vlucas/phpdotenv` and so no installable `lucatume/wp-browser` 3.x.
+
 ## [3.8.3] 2026-11-23;
 
 ### Changed
