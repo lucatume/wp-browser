@@ -36,7 +36,7 @@
     "codeception/module-cli": "^1.0",
     "symfony/process": ">=3.4.47 <7.0",
     "symfony/filesystem": ">=3.4.47 <7.0",
-    "vlucas/phpdotenv": "^4.3 || ^5.8.1",
+    "vlucas/phpdotenv": "^4.3 || ^5.8",
     "ifsnop/mysqldump-php": "^2.12"
   },
   "require-dev": {
